@@ -1,6 +1,4 @@
-# Pipelines Inmegen 
-
-## Documentación de los flujos de trabajo *Pipelines* Inmegen
+# Documentación de los flujos de trabajo *Pipelines* Inmegen
 
 En esta wiki encontrarás la información detallada sobre los flujos de trabajo (*pipelines*) desarrollados y automatizados en el Instituto Nacional de Medicina Genómica, asociados a los servicios de anślisis bioinformáticos del Inmegen.
 
