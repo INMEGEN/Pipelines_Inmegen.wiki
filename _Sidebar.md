@@ -1,4 +1,4 @@
-[Pipelines Inmegen](Pipelines Inmegen)
+[Pipelines Inmegen](HOME)
 
 1. [Instalación](Instalacion)
 2. [Flujo Fastq-QC](Fastq-QC)
