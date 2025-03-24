@@ -6,6 +6,7 @@ El principal objetivo de estos flujos de análisis es el procesamiento de datos 
 
 ## Actualmete se cuenta con los siguientes flujos de análisis:
 
+ - Análisis de calidad de archivos de secuenciación masiva en formato FASTQ
  - Identificación conjunta de variantes Germinales 
  - Identificación de variantes Somáticas
  - Identificación de variantes de datos de RNA-seq
