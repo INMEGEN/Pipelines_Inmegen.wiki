@@ -1,3 +1,10 @@
 # Análisis de calidad de archivos de secuenciación masiva en formato FASTQ
 
-Este flujo de trabajo realiza la identificación de variantes germinales a partir de archivos de secuenciación masiva en formato **FASTQ**.
+Este flujo de trabajo realiza una inspección de la calidad de archivos de secuenciación masiva en formato **FASTQ**.
+
+El flujo está compuesto por los siguentes archivos:
+
+ - Archivo main.nf   
+   Archivo principal con el flujo de trabajo de NexFlow
+ - Archivo nexflow.config  
+   Archivo con la información de configuración del flujo
