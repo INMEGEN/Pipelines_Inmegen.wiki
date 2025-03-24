@@ -1,10 +1,6 @@
 # Configuración del flujo de trabajo 
 
-1. Clonar el repositorio principal siguiendo las instrucciones:
-
-		git clone https://github.com/INMEGEN/Pipelines_INMEGEN.git
-
-2. Verifica si tienes las siguientes herramientas informáticas:
+1. Verifica si tienes las siguientes herramientas informáticas:
 	- [NextFlow](https://www.nextflow.io/docs/latest/index.html) (versión mayor o gual a 22.10.7)
 	- [Docker](https://docs.docker.com/) (versión mayor o gual a 23.0.5)
 	- Imagen de docker pipelinesinmegen/pipelines_inmegen:public, la puedes descargar con el comando: 
