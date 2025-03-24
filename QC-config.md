@@ -1,4 +1,4 @@
-# Configuración del flujo de trabajo 
+# Configuración del flujo de trabajo de Análisis de Calidad de archivos **FASTQ** 
 
 1. Verifica si tienes las siguientes herramientas informáticas:
 	- [NextFlow](https://www.nextflow.io/docs/latest/index.html) (versión mayor o gual a 22.10.7)
@@ -13,11 +13,11 @@
 
 Para mayor información consulta el manual de [Fastq Screen](https://stevenwingett.github.io/FastQ-Screen/).
 
-### Ejecutar el flujo de trabajo
+## Ejecutar el flujo de trabajo
 
 Para correr este flujo de trabajo sigue las siguientes instrucciones:
 
- 1. Completar el archivo sample_info.tsv con la información que se describe en la sección - **Formato del archivo sample_info** -
+ 1. Completar el archivo sample_info.tsv con la información que se describe en la sección **Formato del archivo sample_info**
  2. Editar el archivo de nextflow.config con la siguiente información:
 
 	- Ruta del directorio de salida de nextflow (params.outdir)
